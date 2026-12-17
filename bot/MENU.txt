@@ -1,0 +1,142 @@
+Menu grup pribadi
+Kirim angka 1–6 untuk melihat cara pakai.
+
+1 · Catat transaksi
+makan 15k  •  gaji 2jt
+
+2 · Saldo buku
+saldo  •  saldo kas  •  saldo semua
+
+3 · Ringkasan
+hari ini  •  bulan ini
+
+4 · Pengeluaran
+pengeluaran hari ini
+total pengeluaran bulan ini
+
+5 · Pemasukan
+pendapatan hari ini
+list pemasukan bulan ini
+
+6 · Kategori & riwayat
+kategori bulan ini  •  riwayat hari ini
+
+Buku awal: Pribadi. Tambahkan kas di akhir laporan untuk buku Kas.
+Ketik menu untuk kembali.
+
+─────────────────────────
+
+1 · Catat transaksi
+Ketik keterangan dan nominal. Tambahkan masuk atau keluar bila perlu.
+
+Pengeluaran
+makan 15k
+kemarin bensin 25rb
+keluar servis 150.000
+
+Pemasukan
+gaji 1,5jt
+kas masuk 50k
+
+Beberapa transaksi dalam satu pesan
+kemarin
+makan 15k
+parkir 2k
+
+Maksimal 10 transaksi. Tulis kas di tiap baris untuk buku Kas. Tanggal mengikuti WIB. Bisa juga pakai 2 hari lalu atau DD/MM/YYYY.
+
+draf — periksa rincian
+simpan — setujui dalam 10 menit
+batal — batalkan, lalu ketik ulang
+
+Kirim menu untuk kembali.
+
+─────────────────────────
+
+2 · Saldo buku
+saldo — saldo Pribadi
+saldo kas — saldo Kas
+saldo semua — saldo tiap buku
+
+Saldo mencakup semua tanggal. Untuk melihat selisih uang masuk dan keluar bulan ini, kirim bulan ini.
+
+Kirim menu untuk kembali.
+
+─────────────────────────
+
+3 · Ringkasan
+Lihat total masuk, keluar dan selisihnya. Pilih satu periode.
+
+hari ini
+kemarin
+minggu ini
+bulan ini
+bulan lalu
+
+Contoh buku lain
+ringkasan bulan ini kas
+ringkasan hari ini semua
+
+Minggu dimulai Senin. Periode berjalan dihitung sampai hari ini (WIB).
+
+Kirim menu untuk kembali.
+
+─────────────────────────
+
+4 · Pengeluaran
+Total saja
+total pengeluaran hari ini
+total pengeluaran bulan ini
+
+Total dan daftar transaksi
+pengeluaran hari ini
+list pengeluaran bulan ini
+
+Buku lain
+pengeluaran hari ini kas
+pengeluaran bulan ini semua
+
+Periode lain: kemarin, minggu ini, bulan lalu. Tanpa periode, laporan menampilkan hari ini.
+Daftar berisi 8 transaksi per halaman. Contoh halaman berikutnya:
+pengeluaran bulan ini hal 2
+
+Kirim menu untuk kembali.
+
+─────────────────────────
+
+5 · Pemasukan
+Total saja
+total pemasukan hari ini
+total pemasukan bulan ini
+
+Total dan daftar transaksi
+pemasukan hari ini
+list pemasukan bulan ini
+
+Buku lain
+pemasukan hari ini kas
+pemasukan bulan ini semua
+
+Periode lain: kemarin, minggu ini, bulan lalu. Tanpa periode, laporan menampilkan hari ini.
+Kata pendapatan juga bisa dipakai.
+Daftar berisi 8 transaksi per halaman. Contoh halaman berikutnya:
+pemasukan bulan ini hal 2
+
+Kirim menu untuk kembali.
+
+─────────────────────────
+
+6 · Kategori & riwayat
+Pengeluaran per kategori
+kategori hari ini
+kategori bulan ini
+kategori bulan ini kas
+
+Semua jenis transaksi
+riwayat hari ini
+riwayat kemarin
+riwayat bulan ini semua
+
+Urutan dari tanggal terbaru. Tambahkan hal 2 di akhir untuk halaman kedua. Buka website untuk mengubah atau menghapus transaksi.
+
+Kirim menu untuk kembali.

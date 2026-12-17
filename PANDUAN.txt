@@ -1,0 +1,21 @@
+DuwekkuSu Publik untuk InfinityFree
+
+1. Buat proyek Supabase terpisah untuk versi publik. Di SQL Editor proyek
+   kosong itu, jalankan setup.sql satu kali. Jangan impor data pribadi.
+2. Aktifkan pendaftaran Email dan konfirmasi email. Konfigurasi SMTP sendiri
+   untuk mengirim email verifikasi kepada pengguna publik. Atur batas
+   pengiriman dan pendaftaran sesuai kapasitas proyek.
+3. Di Authentication > URL Configuration, isi Site URL dengan alamat HTTPS
+   InfinityFree. Tambahkan URL lengkap index.html ke Redirect URLs.
+4. Isi URL Supabase dan publishable key pada htdocs/config.js.
+5. Unggah lima file di dalam folder htdocs ke htdocs domain InfinityFree.
+6. Buat dua akun uji. Verifikasi email dan masuk. Catat pemasukan dan
+   pengeluaran di akun A. Pastikan akun B menampilkan buku kosong dan tidak
+   bisa membaca atau mengubah transaksi akun A. Ulangi sebaliknya. Pastikan
+   akses tanpa login tidak dapat membaca data. Periksa RLS untuk buku dan
+   transaksi sebelum membagikan URL.
+7. Uji dashboard, perbandingan, CSV dan login ulang di perangkat lain.
+
+Setiap akun mendapatkan buku Pribadi dan Kas pada login pertama.
+Sampaikan ke pengguna bagaimana data disimpan dan cara meminta penghapusan.
+Bot WhatsApp tersedia di folder bot. Lihat README.md untuk pemasangan per pengguna.
